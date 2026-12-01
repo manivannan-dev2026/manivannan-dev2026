@@ -9,6 +9,7 @@
 * 🚌 **[Namma Tamil Nadu Smart Bus Tracker](https://streamlit.app)** — Live Crowdsourced GPS & Crowd Monitoring
 * 🏪 **[Smart Business Billing & Stock App](https://streamlit.app)** — Paperless WhatsApp E-Bill & Permanent Sales Tracker
 * 📅 **[Smart Tamil & English Calendar](https://streamlit.app)** — Tamil Date, Holidays, Purnima/Amavasya & Activity Scheduler
+* 📄 **[Smart PDF Compressor & Merger Tool](https://smart-pdf-tool-g728odsear4yaidtmxqty6.streamlit.app/)** — Online PDF Size Reducer & Document Merger
 
 ### 🛠️ Technical Skills:
 * **Languages & Libraries:** Python, Pandas, NumPy, SciPy
